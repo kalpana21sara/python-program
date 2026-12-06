@@ -1,0 +1,6 @@
+print("My daily routine printer.")
+print("I wake up at 7 am.")
+print("I go to school at 8 am.")
+print("I come back from school at 3 pm.")
+print("I go to bed at 10 pm.")
+print("sunday,saturday: I attend codingal classes.")
